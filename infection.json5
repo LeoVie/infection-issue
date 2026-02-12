@@ -1,0 +1,15 @@
+{
+  "$schema": "vendor/infection/infection/resources/schema.json",
+  "timeout": 10,
+  "source": {
+    "directories": [
+      "src"
+    ],
+  },
+  "mutators": {
+    "@default": true,
+    "global-ignoreSourceCodeByRegex": [
+      "\\$this->logger->info.*"
+    ]
+  }
+}
